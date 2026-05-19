@@ -1,0 +1,9 @@
+data/raw/
+*.pyc
+__pycache__/
+.ipynb_checkpoints/
+.env
+*.csv
+*.xlsx
+!data/processed/.gitkeep
+.DS_Store
